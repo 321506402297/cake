@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Events & Workshops — Beeehive</title>
+  <meta name="description" content="Plan a baking workshop, dessert stall, corporate spread, or celebration with Beeehive.">
+  <meta name="theme-color" content="#FBF7EE">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body data-page="events">
+<a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+<header class="site-header" id="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html#top" aria-label="Beeehive home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round">
+            <polygon points="10,3 17,7 17,15 10,19 3,15 3,7"/>
+            <polygon points="22,12 29,16 29,24 22,28 15,24 15,16"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Beeehive</span>
+          <span class="brand-tag">Baked · Captured · Gifted</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary"><ul><li><a data-nav="home" href="index.html">Home</a></li><li><a data-nav="hampers" href="hampers.html">Hampers</a></li><li><a data-nav="menu" href="menu.html">From the Oven</a></li><li><a data-nav="events" href="events.html" aria-current="page">Events</a></li><li><a data-nav="about" href="about.html">Our Story</a></li></ul></nav>
+
+      <div class="header-actions">
+        <button type="button" class="pill pill-cocoa pill-sm bag-trigger" id="bag-trigger" aria-haspopup="dialog">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 7h12l1 13H5L6 7z"/>
+            <path d="M9 7a3 3 0 0 1 6 0"/>
+          </svg>
+          <span>Bag</span>
+          <span class="bag-count" id="bag-count">0</span>
+        </button>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+<dialog id="mobile-drawer" class="mobile-drawer" closedby="any" aria-label="Site navigation"><div class="drawer-head"><span class="brand-name">Beeeehive</span><button type="button" class="icon-close" id="drawer-close" aria-label="Close navigation menu">&times;</button></div><nav aria-label="Mobile"><ul class="drawer-links"><li><a href="index.html">Home</a></li><li><a href="hampers.html#occasions">Occasions</a></li><li><a href="hampers.html#hampers">Curate a ₹2,500 hamper</a></li><li><a href="menu.html">From the oven</a></li><li><a href="events.html">Events &amp; workshops</a></li><li><a href="about.html#story">Meet Ananya &amp; Praneeth</a></li><li><a href="about.html#faq">Questions</a></li><li><a href="about.html#visit">Find us in Kukatpally</a></li></ul></nav><div class="drawer-foot"><a class="pill pill-honey pill-block" href="hampers.html#hampers">Build a gift hamper</a><a class="text-link" href="https://wa.me/919618300816" target="_blank" rel="noopener">WhatsApp +91 96183 00816</a></div></dialog>
+<div id="top"></div>
+<main id="main-content" tabindex="-1"><section class="page-intro events-page-hero band-pistachio"><div class="wrap"><div class="events-page-hero-grid"><div class="events-page-hero-copy"><p class="card-kicker">Workshops · Pop-ups · Celebrations</p><h1>Make your gathering a little sweeter.</h1><p class="lead">From hands-on baking and campus stalls to corporate dessert tables, tell us what you’re bringing people together for.</p><div class="events-hero-actions"><a class="pill pill-honey" href="events.html#events">Plan an event</a><a class="text-link" href="https://wa.me/919618300816" target="_blank" rel="noopener">Talk with the chefs</a></div><p class="events-hero-meta">Made in Kukatpally · Serving Hyderabad &amp; beyond</p></div><div class="events-page-hero-visual"><img src="assets/events-hero-founders.jpg" alt="Ananya and Praneeth with a table of Beeehive bakes" width="1420" height="1220" fetchpriority="high"></div></div><ul class="events-hero-services" aria-label="Event experiences"><li><span class="events-service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10h18M5 10V6h14v4M6 10v10m12-10v10M3 20h18M9 6V4h6v2"/></svg></span><span><strong>Campus pop-ups</strong><small>GITAM · BITS · ICFAI</small></span></li><li><span class="events-service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19h16M6 16h12M8 16V9a4 4 0 0 1 8 0v7M9 5c0-1 1-2 1-3m4 3c0-1 1-2 1-3"/></svg></span><span><strong>Hands-on workshops</strong><small>Students · Teams · Guests</small></span></li><li><span class="events-service-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11h18l-2 9H5l-2-9Z"/><path d="M7 11V7a5 5 0 0 1 10 0v4M8 15h8"/></svg></span><span><strong>Celebration spreads</strong><small>Corporate · Milestones · More</small></span></li></ul></div></section><section id="events" class="event-booking-section band-surface">
+      <div class="wrap events-grid">
+        <div class="events-copy">
+          <p class="card-kicker">Start with the occasion</p>
+          <h2>What are we planning together?</h2>
+          <p class="lead">From campus pop-ups at ICFAI, BITS, and Knowledge City to corporate dessert spreads and intimate celebrations — choose an experience to pre-fill your enquiry.</p>
+
+          <div class="event-cards" id="event-cards" role="group" aria-label="Event formats"></div>
+        </div>
+
+        <div class="event-form-wrap">
+          <form class="card event-form" id="event-form" aria-labelledby="event-form-heading" novalidate>
+            <h3 id="event-form-heading">Request an event callback</h3>
+            <p class="note">Share your date and rough headcount. Ananya or Praneeth will call you back.</p>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="ev-kind">Format <span aria-hidden="true">*</span></label>
+                <select id="ev-kind" name="kind" required>
+                  <option value="Live baking workshop">Live baking workshop</option>
+                  <option value="Dessert stall or pop-up">Dessert stall or pop-up</option>
+                  <option value="Corporate dessert spread">Corporate dessert spread</option>
+                  <option value="Celebration cakes and table">Celebration cakes and table</option>
+                  <option value="Beeehive Social weekend">Beeehive Social weekend</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="ev-date">Event date <span aria-hidden="true">*</span></label>
+                <input id="ev-date" name="date" type="date" required>
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="ev-name">Your name <span aria-hidden="true">*</span></label>
+                <input id="ev-name" name="name" type="text" required autocomplete="name" enterkeyhint="next">
+              </div>
+              <div class="field">
+                <label for="ev-phone">Phone number <span aria-hidden="true">*</span></label>
+                <input id="ev-phone" name="phone" type="tel" required autocomplete="tel" inputmode="tel" placeholder="+91 98…" enterkeyhint="next">
+              </div>
+            </div>
+
+            <div class="field-row">
+              <div class="field">
+                <label for="ev-guests">Approximate guests <span aria-hidden="true">*</span></label>
+                <input id="ev-guests" name="guests" type="number" min="5" max="5000" required inputmode="numeric" placeholder="e.g. 45">
+              </div>
+              <div class="field">
+                <label for="ev-venue">Venue or area</label>
+                <input id="ev-venue" name="venue" type="text" placeholder="e.g. Knowledge City, HITEC">
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="ev-notes">Anything we should know?</label>
+              <textarea id="ev-notes" name="notes" rows="3" placeholder="Dietary preferences, theme colours, setup timing…"></textarea>
+            </div>
+
+            <p class="form-error" id="ev-error" role="alert" hidden></p>
+
+            <button class="pill pill-cocoa pill-block" type="submit">Send booking request</button>
+            <div class="form-success" id="ev-status" role="status" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section><section class="events-proof band-obsidian" id="event-journey">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="card-kicker">Our journey through events</p>
+          <h2>From campus pop-ups to the convention floor.</h2>
+          <p class="lead">What began with friends and campus stalls grew into a name event planners across Hyderabad ask for. Beeehive has served students, catered corporate gatherings, and carried its small-batch bakes to Bengaluru.</p>
+        </div>
+        <div class="event-gallery" aria-labelledby="event-gallery-title">
+          <div class="event-gallery-heading">
+            <p class="card-kicker">A few moments from the road</p>
+            <h3 id="event-gallery-title">Places we’ve baked and gathered.</h3>
+          </div>
+          <figure class="event-gallery-feature">
+            <img src="assets/event-stall-night.jpg" alt="BeeeHive dessert stall glowing with lights at an evening outdoor event" width="1280" height="626" loading="lazy">
+            <figcaption><span>Pop-ups after dark</span><strong>Fresh bakes, warm lights, and a table full of treats.</strong></figcaption>
+          </figure>
+          <div class="event-venue-grid">
+            <article class="event-venue-card">
+              <img src="assets/event-gitam.jpg" alt="BeeeHive team at a GITAM University campus pop-up" width="281" height="268" loading="lazy">
+              <div class="event-venue-meta"><span class="event-place-icon event-place-logo" aria-hidden="true"><img src="assets/venue-gitam.png" alt="" width="178" height="178"></span><div><strong>GITAM University</strong><span>Hyderabad · Campus pop-up</span></div></div>
+            </article>
+            <article class="event-venue-card">
+              <img src="assets/event-sattva.jpg" alt="BeeeHive dessert stall at Sattva Knowledge City" width="281" height="268" loading="lazy">
+              <div class="event-venue-meta"><span class="event-place-icon event-place-logo" aria-hidden="true"><img src="assets/venue-sattva.png" alt="" width="150" height="150"></span><div><strong>Sattva Knowledge City</strong><span>Hyderabad · Dessert stall</span></div></div>
+            </article>
+            <article class="event-venue-card">
+              <img src="assets/event-tworks.jpg" alt="Ananya and Praneeth serving BeeeHive bakes at T-Works" width="282" height="269" loading="lazy">
+              <div class="event-venue-meta"><span class="event-place-icon event-place-logo" aria-hidden="true"><img src="assets/venue-tworks.png" alt="" width="165" height="165"></span><div><strong>T-Works</strong><span>Hyderabad · Pop-up</span></div></div>
+            </article>
+            <article class="event-venue-card">
+              <img src="assets/event-icfai.jpg" alt="BeeeHive chef arranging desserts at an ICFAI College stall" width="282" height="269" loading="lazy">
+              <div class="event-venue-meta"><span class="event-place-icon event-place-logo" aria-hidden="true"><img src="assets/venue-icfai.png" alt="" width="179" height="179"></span><div><strong>ICFAI College</strong><span>Hyderabad · Campus event</span></div></div>
+            </article>
+            <article class="event-venue-card">
+              <img src="assets/event-bits.jpg" alt="BeeeHive outdoor dessert stall at BITS Pilani, Hyderabad" width="282" height="268" loading="lazy">
+              <div class="event-venue-meta"><span class="event-place-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m2 9 10-5 10 5-10 5L2 9Z"/><path d="M6 11v5c3 2 9 2 12 0v-5M22 9v6"/></svg></span><div><strong>BITS Pilani</strong><span>Hyderabad · Student pop-up</span></div></div>
+            </article>
+            <article class="event-venue-card">
+              <img src="assets/event-jbit.jpg" alt="BeeeHive chefs leading a hands-on activity at JBIT" width="282" height="269" loading="lazy">
+              <div class="event-venue-meta"><span class="event-place-icon event-place-logo event-place-logo-jbit" aria-hidden="true"><img src="assets/venue-jbit.png" alt="" width="82" height="82"></span><div><strong>JBIT</strong><span>Hyderabad · Workshop</span></div></div>
+            </article>
+            <article class="event-venue-card">
+              <img src="assets/event-mindspace.jpg" alt="BeeeHive stall at a Mind Space gathering" width="283" height="269" loading="lazy">
+              <div class="event-venue-meta"><span class="event-place-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V4h10v17M14 9h6v12M2 21h20"/><path d="M8 8h2m-2 4h2m-2 4h2m8-1h-2m2 4h-2"/></svg></span><div><strong>Mind Space</strong><span>Hyderabad · Community event</span></div></div>
+            </article>
+            <article class="event-venue-card">
+              <img src="assets/event-akan.jpg" alt="BeeeHive pop-up at a colorful AKAN gathering" width="283" height="269" loading="lazy">
+              <div class="event-venue-meta"><span class="event-place-icon event-place-logo" aria-hidden="true"><img src="assets/venue-akan.png" alt="" width="163" height="163"></span><div><strong>AKAN</strong><span>Hyderabad · Pop-up</span></div></div>
+            </article>
+            <article class="event-venue-card">
+              <img src="assets/event-iit-workshop.jpg" alt="Children taking part in a BeeeHive baking activity" width="281" height="267" loading="lazy">
+              <div class="event-venue-meta"><span class="event-place-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m2 9 10-5 10 5-10 5L2 9Z"/><path d="M6 11v5c3 2 9 2 12 0v-5M22 9v6"/></svg></span><div><strong>IIT Hyderabad</strong><span>Workshop &amp; learning activity</span></div></div>
+            </article>
+          </div>
+        </div>
+        <div class="convention-note">
+          <h3 class="convention-title"><span class="event-place-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18h18M5 15h14M7 15V9a5 5 0 0 1 10 0v6M9 5c0-1 1-2 1-3m4 3c0-1 1-2 1-3"/></svg></span>Food Connoisseurs India Convention</h3>
+          <p>A first-year Hyderabad brand on the national stage. At the convention's 10th edition in Bengaluru, the chefs networked with celebrated chefs and restaurateurs — proof that small hives can fly far.</p>
+        </div>
+        <div class="collaboration-block">
+          <h3>Esteemed collaborations</h3>
+          <p>Sattva Knowledge City · Papaya · T-Works · The Club of Seven (Season 11) · University of Hyderabad · ICFAI Law School · AKAN · JBIET · LakeShore · GITAM · VNR VJIET · IBS Hyderabad · Vidya Jyothi Institute of Technology</p>
+        </div>
+        <div class="social-feature">
+          <img src="assets/beehive-social.jpg" alt="Guests gathered for a Beeehive Social weekend" width="550" height="615" loading="lazy">
+          <div><p class="card-kicker">BeeeHive Social</p><h3>A weekend ritual, together.</h3><p>Gathering, music, and hands-on activities. We believe the best connections happen in person, not through a screen.</p></div>
+        </div>
+        <a class="pill pill-honey" href="events.html#events">Plan an event with us</a>
+      </div>
+    </section></main>
+
+<footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">Beeehive</p>
+          <p class="note">Baked. Captured. Gifted. Desserts, keepsake hampers, and events crafted in Kukatpally, Hyderabad.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="hampers.html#hampers">Curate a hamper</a></li>
+            <li><a href="menu.html#menu">From the oven</a></li>
+            <li><a href="events.html#events">Events &amp; stalls</a></li>
+            <li><a href="about.html#story">Our story</a></li>
+            <li><a href="admin.html">Owner console</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Visit &amp; connect</h4>
+          <p class="footer-address">
+            Plot No. 120, Road No. 2,<br>
+            Shanthi Nagar, Kukatpally, Hyderabad
+          </p>
+          <ul class="footer-links">
+            <li><a href="https://www.google.com/maps/search/?api=1&query=Plot+No+120+Road+No+2+Shanthi+Nagar+Kukatpally+Hyderabad" target="_blank" rel="noopener">Open in Google Maps</a></li>
+            <li><a href="tel:+919618300816">+91 96183 00816</a></li>
+            <li><a href="https://wa.me/919618300816" target="_blank" rel="noopener">WhatsApp Beeehive</a></li>
+            <li><a href="https://instagram.com/beeehive.bake" target="_blank" rel="noopener">@beeehive.bake on Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-legal">
+        <span>&copy; 2025–2026 Beeehive, Hyderabad.</span>
+        <span>Hamper contents, sizes, and final presentation are confirmed with you prior to packing.</span>
+      </div>
+    </div>
+  </footer>
+<dialog id="bag-dialog" class="modal-dialog" closedby="any" aria-labelledby="bag-dialog-title">
+    <div class="dialog-head">
+      <h2 id="bag-dialog-title">Your bag</h2>
+      <button type="button" class="icon-close" id="bag-close" aria-label="Close bag">&times;</button>
+    </div>
+    <div class="dialog-body" id="bag-body"></div>
+  </dialog>
+<dialog id="ask-dialog" class="modal-dialog" closedby="any" aria-labelledby="ask-dialog-title">
+    <div class="dialog-head">
+      <h2 id="ask-dialog-title">Ask Ananya &amp; Praneeth</h2>
+      <button type="button" class="icon-close" id="ask-close" aria-label="Close question dialog">&times;</button>
+    </div>
+    <div class="dialog-body">
+      <p class="note">Need eggless options, custom cake sketches, or bulk corporate pricing? Write your question below and send it straight to our WhatsApp.</p>
+      <div class="field">
+        <label for="ask-input">Your question</label>
+        <textarea id="ask-input" rows="3" placeholder="Hi Beeehive! Can we customize 25 hampers with our company ribbon?"></textarea>
+      </div>
+      <div class="dialog-actions">
+        <a class="pill pill-honey pill-block" id="ask-whatsapp" href="https://wa.me/919618300816" target="_blank" rel="noopener">Send on WhatsApp</a>
+      </div>
+    </div>
+  </dialog>
+<div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
