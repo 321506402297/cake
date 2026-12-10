@@ -6,9 +6,11 @@
   <title>Events & Workshops — Beeehive</title>
   <meta name="description" content="Plan a baking workshop, dessert stall, corporate spread, or celebration with Beeehive.">
   <meta name="theme-color" content="#FBF7EE">
+  <link rel="icon" type="image/png" href="assets/beeehive-topbar-icon.png">
+  <link rel="apple-touch-icon" href="assets/beeehive-topbar-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Playfair+Display:ital,wght@1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script src="app.js" defer></script>
 </head>
@@ -18,10 +20,7 @@
     <div class="wrap header-inner">
       <a class="brand" href="index.html#top" aria-label="Beeehive home">
         <span class="brand-mark" aria-hidden="true">
-          <svg width="24" height="24" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round">
-            <polygon points="10,3 17,7 17,15 10,19 3,15 3,7"/>
-            <polygon points="22,12 29,16 29,24 22,28 15,24 15,16"/>
-          </svg>
+          <img src="assets/beeehive-topbar-icon.png" alt="" width="42" height="42">
         </span>
         <span class="brand-text">
           <span class="brand-name">Beeehive</span>
@@ -190,43 +189,74 @@
       </div>
     </section></main>
 
-<footer class="site-footer">
-    <div class="wrap">
-      <div class="footer-grid">
-        <div>
-          <p class="footer-brand">Beeehive</p>
-          <p class="note">Baked. Captured. Gifted. Desserts, keepsake hampers, and events crafted in Kukatpally, Hyderabad.</p>
+<footer class="bh-footer">
+  <div class="bh-footer__inner">
+
+    <div class="bh-footer__grid">
+
+      <!-- Brand -->
+      <div class="bh-footer__brand">
+        <a href="index.html#top" class="bh-footer__logo">
+          <span class="bh-footer__mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 2l4 2.3v4.6L12 11.2 8 8.9V4.3L12 2zM6 12.5l4 2.3v4.6L6 21.7l-4-2.3v-4.6l4-2.3zm12 0l4 2.3v4.6l-4 2.3-4-2.3v-4.6l4-2.3z"/>
+            </svg>
+          </span>
+          <span class="bh-footer__wordmark">Beeehive</span>
+        </a>
+        <p class="bh-footer__tagline">Baked. Captured. Gifted.</p>
+        <p class="bh-footer__desc">
+          Desserts, keepsake hampers, and events crafted in Kukatpally, Hyderabad.
+        </p>
+      </div>
+
+      <!-- Explore -->
+      <div class="bh-footer__col">
+        <h3 class="bh-footer__label">Explore</h3>
+        <ul class="bh-footer__links">
+          <li><a href="hampers.html#hampers">Curate a hamper</a></li>
+          <li><a href="menu.html#menu">From the oven</a></li>
+          <li><a href="events.html#events">Events &amp; stalls</a></li>
+          <li><a href="about.html#story">Our story</a></li>
+          <li><a href="admin.html" class="bh-link--muted">Owner console</a></li>
+        </ul>
+      </div>
+
+      <!-- Visit & connect -->
+      <div class="bh-footer__col">
+        <h3 class="bh-footer__label">Visit &amp; connect</h3>
+        <address class="bh-footer__address">
+          Plot No. 120, Road No. 2,<br>
+          Shanthi Nagar, Kukatpally, Hyderabad
+        </address>
+
+        <div class="bh-footer__direct">
+          <a href="https://maps.google.com/?q=Plot+No.+120,+Road+No.+2,+Shanthi+Nagar,+Kukatpally,+Hyderabad" target="_blank" rel="noopener">
+            Open in Google Maps <span>&#8599;</span>
+          </a>
+          <a href="tel:+919618300816">+91 96183 00816</a>
         </div>
-        <div>
-          <h4>Explore</h4>
-          <ul class="footer-links">
-            <li><a href="hampers.html#hampers">Curate a hamper</a></li>
-            <li><a href="menu.html#menu">From the oven</a></li>
-            <li><a href="events.html#events">Events &amp; stalls</a></li>
-            <li><a href="about.html#story">Our story</a></li>
-            <li><a href="admin.html">Owner console</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Visit &amp; connect</h4>
-          <p class="footer-address">
-            Plot No. 120, Road No. 2,<br>
-            Shanthi Nagar, Kukatpally, Hyderabad
-          </p>
-          <ul class="footer-links">
-            <li><a href="https://www.google.com/maps/search/?api=1&query=Plot+No+120+Road+No+2+Shanthi+Nagar+Kukatpally+Hyderabad" target="_blank" rel="noopener">Open in Google Maps</a></li>
-            <li><a href="tel:+919618300816">+91 96183 00816</a></li>
-            <li><a href="https://wa.me/919618300816" target="_blank" rel="noopener">WhatsApp Beeehive</a></li>
-            <li><a href="https://instagram.com/beeehive.bake" target="_blank" rel="noopener">@beeehive.bake on Instagram</a></li>
-          </ul>
+
+        <div class="bh-footer__pills">
+          <a href="https://wa.me/919618300816" target="_blank" rel="noopener" class="bh-pill bh-pill--dark">
+            WhatsApp Beeehive
+          </a>
+          <a href="https://instagram.com/beeehive.bake" target="_blank" rel="noopener" class="bh-pill bh-pill--outline">
+            @beeehive.bake on Instagram
+          </a>
         </div>
       </div>
-      <div class="footer-legal">
-        <span>&copy; 2025–2026 Beeehive, Hyderabad.</span>
-        <span>Hamper contents, sizes, and final presentation are confirmed with you prior to packing.</span>
-      </div>
+
     </div>
-  </footer>
+
+    <!-- Bottom Bar -->
+    <div class="bh-footer__bottom">
+      <span>&copy; 2025&ndash;2026 Beeehive, Hyderabad.</span>
+      <span>Hamper contents, sizes, and final presentation are confirmed with you prior to packing.</span>
+    </div>
+
+  </div>
+</footer>
 <dialog id="bag-dialog" class="modal-dialog" closedby="any" aria-labelledby="bag-dialog-title">
     <div class="dialog-head">
       <h2 id="bag-dialog-title">Your bag</h2>

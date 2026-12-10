@@ -127,9 +127,9 @@
       title: 'Cookies presentation',
       note: 'Packaging reference only',
       options: [
-        { code: 'C1', label: 'Window box', icon: 'box' },
-        { code: 'C2', label: 'Cookie jar', icon: 'jar' },
-        { code: 'C3', label: 'Cookie pouch', icon: 'pouch' },
+        { code: 'C1', label: 'Window box', icon: 'box', img: 'assets/hamper/c1-window-box.jpg' },
+        { code: 'C2', label: 'Cookie jar', icon: 'jar', img: 'assets/hamper/c2-cookie-jar.jpg' },
+        { code: 'C3', label: 'Cookie pouch', icon: 'pouch', img: 'assets/hamper/c3-cookie-pouch.jpg' },
       ],
     },
     {
@@ -137,6 +137,9 @@
       step: '02',
       title: 'Artisan coffee',
       note: 'Indian roasters',
+      refImg: 'assets/hamper/coffee-reference.jpg',
+      refAlt: 'Coffee reference pack (Toffee Coffee Roasters pictured)',
+      refCaption: 'Catalog reference pictured — Sleepy Owl or Blue Tokai packed per your choice.',
       options: [
         { code: 'Roast A', label: 'Sleepy Owl', icon: 'coffee' },
         { code: 'Roast B', label: 'Blue Tokai', icon: 'coffee' },
@@ -148,8 +151,8 @@
       title: 'Gourmet chocolate',
       note: 'Assortment confirmed pre-pack',
       options: [
-        { code: 'G1', label: 'Square chocolate box', icon: 'chocSq' },
-        { code: 'G2', label: 'Long chocolate box', icon: 'chocLong' },
+        { code: 'G1', label: 'Square chocolate box', icon: 'chocSq', img: 'assets/hamper/g1-square-choc.jpg' },
+        { code: 'G2', label: 'Long chocolate box', icon: 'chocLong', img: 'assets/hamper/g2-long-choc.jpg' },
       ],
     },
     {
@@ -158,8 +161,8 @@
       title: 'Tech pouch',
       note: 'Pouch only; electronics excluded',
       options: [
-        { code: 'T1', label: 'Compartment tech organiser', icon: 'techOrg' },
-        { code: 'T2', label: 'Personalised tech pouch', icon: 'techPers' },
+        { code: 'T1', label: 'Compartment tech organiser', icon: 'techOrg', img: 'assets/hamper/t1-tech-organiser.jpg' },
+        { code: 'T2', label: 'Personalised tech pouch', icon: 'techPers', img: 'assets/hamper/t2-personalised-pouch.jpg' },
       ],
     },
     {
@@ -168,10 +171,10 @@
       title: 'Table & desk accessory',
       note: 'Final model matched to box',
       options: [
-        { code: 'D1', label: 'Colourful planter', icon: 'planter' },
-        { code: 'D2', label: 'Lamp & pen holder', icon: 'lamp' },
-        { code: 'D3', label: 'Gold-tone planter', icon: 'goldPot' },
-        { code: 'D4', label: 'Classic desk clock', icon: 'clock' },
+        { code: 'D1', label: 'Colourful planter', icon: 'planter', img: 'assets/hamper/d1-colourful-planter.jpg' },
+        { code: 'D2', label: 'Lamp & pen holder', icon: 'lamp', img: 'assets/hamper/d2-lamp-pen-holder.jpg' },
+        { code: 'D3', label: 'Gold-tone planter', icon: 'goldPot', img: 'assets/hamper/d3-gold-planter.jpg' },
+        { code: 'D4', label: 'Classic desk clock', icon: 'clock', img: 'assets/hamper/d4-desk-clock.jpg' },
       ],
     },
     {
@@ -180,12 +183,12 @@
       title: 'Hamper style',
       note: 'Presentation vessel',
       options: [
-        { code: 'H1', label: 'Woven basket · black bow', icon: 'basket' },
-        { code: 'H2', label: 'Kraft box · ivory ribbon', icon: 'kraft' },
-        { code: 'H3', label: 'Rustic tray · jute ribbon', icon: 'tray' },
-        { code: 'H4', label: 'Pastel woven basket', icon: 'basket' },
-        { code: 'H5', label: 'Charcoal rope basket', icon: 'rope' },
-        { code: 'H6', label: 'Structured handle hamper', icon: 'handle' },
+        { code: 'H1', label: 'Woven basket · black bow', icon: 'basket', img: 'assets/hamper/h1-woven-basket.jpg' },
+        { code: 'H2', label: 'Kraft box · ivory ribbon', icon: 'kraft', img: 'assets/hamper/h2-kraft-box.jpg' },
+        { code: 'H3', label: 'Rustic tray · jute ribbon', icon: 'tray', img: 'assets/hamper/h3-rustic-tray.jpg' },
+        { code: 'H4', label: 'Pastel woven basket', icon: 'basket', img: 'assets/hamper/h4-pastel-basket.jpg' },
+        { code: 'H5', label: 'Charcoal rope basket', icon: 'rope', img: 'assets/hamper/h5-charcoal-basket.jpg' },
+        { code: 'H6', label: 'Structured handle hamper', icon: 'handle', img: 'assets/hamper/h6-handle-hamper.jpg' },
       ],
     },
   ];
@@ -268,12 +271,12 @@
     { name: 'Death by Kunafa', cat: 'signatures', tag: 'Chef favourite', desc: 'Crisp toasted kataifi and pistachio cream beneath smooth dark chocolate.', img: 'assets/kunafa.jpg' },
     { name: 'Matilda Cake Tub', cat: 'signatures', tag: 'Rich chocolate', desc: 'Deep moist chocolate sponge drenched in glossy warm fudge sauce.', img: 'assets/matilda.jpg' },
     { name: 'Banana Bread', cat: 'loaves', tag: 'Everyday loaf', desc: 'A moist loaf for slow mornings — the everyday one.', img: 'assets/banana-bread.jpg' },
-    { name: 'Moist Loaves & Bundt Cakes', cat: 'loaves', tag: 'Everyday bakes', desc: 'Moist loaves and bundts for slow mornings.', svg: 'cakes' },
-    { name: 'Small-Batch Cookies', cat: 'loaves', tag: 'Hamper staple', desc: 'Crunchy, fresh cookies made for sharing.', svg: 'cookies' },
-    { name: 'Custom Celebration Cakes', cat: 'custom', tag: 'Made to order', desc: 'Bespoke cakes designed entirely around your story. Share your theme in order notes.', svg: 'cakes' },
-    { name: 'Cupcakes', cat: 'custom', tag: 'Party boxes', desc: 'Tiny treats for birthdays, dessert tables, and celebrations.', svg: 'cupcakes' },
-    { name: 'Pistachio Kunafa Chocolate', cat: 'custom', tag: 'Gift-boxed', desc: 'Crisp kunafa and pistachio wrapped in smooth chocolate — the viral one.', svg: 'kunafabar' },
-    { name: 'Classic Mousse Cups', cat: 'signatures', tag: 'Light & silky', desc: 'Silky, layered, and light — the elegant one.', svg: 'mousse' },
+    { name: 'Moist Loaves & Bundt Cakes', cat: 'loaves', tag: 'Everyday bakes', desc: 'Moist loaves and bundts for slow mornings.', img: 'assets/loaves-bundt.jpg' },
+    { name: 'Small-Batch Cookies', cat: 'loaves', tag: 'Hamper staple', desc: 'Crunchy, fresh cookies made for sharing.', img: 'assets/cookies.jpg' },
+    { name: 'Custom Celebration Cakes', cat: 'custom', tag: 'Made to order', desc: 'Bespoke cakes designed entirely around your story. Share your theme in order notes.', img: 'assets/custom-cakes.jpg' },
+    { name: 'Cupcakes', cat: 'custom', tag: 'Party boxes', desc: 'Tiny treats for birthdays, dessert tables, and celebrations.', img: 'assets/cupcakes.jpg' },
+    { name: 'Pistachio Kunafa Chocolate', cat: 'custom', tag: 'Gift-boxed', desc: 'Crisp kunafa and pistachio wrapped in smooth chocolate — the viral one.', img: 'assets/kunafa-chocolate.jpg' },
+    { name: 'Classic Mousse Cups', cat: 'signatures', tag: 'Light & silky', desc: 'Silky, layered, and light — the elegant one.', img: 'assets/mousse-cups.jpg' },
   ];
 
   const EVENT_FORMATS = [
@@ -506,6 +509,9 @@
     if (heroStatus) heroStatus.textContent = `${chosenCount} of ${HAMPER_GROUPS.length} hamper choices selected`;
     if (heroMeter) heroMeter.style.width = `${(chosenCount / HAMPER_GROUPS.length) * 100}%`;
 
+    const barText = $('#builder-bar-text');
+    if (barText) barText.textContent = allChosen ? `All ${HAMPER_GROUPS.length} chosen · ₹${CURRENCY.format(HAMPER_BUDGET)}` : `${chosenCount} of ${HAMPER_GROUPS.length} chosen`;
+
     const hex = $('#hex-progress');
     hex.textContent = '';
     hex.setAttribute('aria-label', `${chosenCount} of ${HAMPER_GROUPS.length} categories selected`);
@@ -550,14 +556,26 @@
 
       const grid = el('div', 'option-grid');
       group.options.forEach((opt, idx) => {
-        const btn = el('button', 'option-card');
+        const btn = el('button', opt.img ? 'option-card has-img' : 'option-card');
         btn.type = 'button';
         btn.setAttribute('aria-pressed', String(selectedHamper[group.key] === idx));
-        const iconWrap = el('span', 'option-icon');
-        iconWrap.append(svgIcon(ICONS[opt.icon]));
-        const meta = el('span', 'option-meta');
-        meta.append(el('span', 'option-code', opt.code), el('span', 'option-label', opt.label));
-        btn.append(iconWrap, meta);
+        if (opt.img) {
+          const thumb = el('span', 'option-thumb');
+          const img = el('img');
+          img.src = opt.img;
+          img.alt = `${opt.code} ${opt.label} reference`;
+          img.loading = 'lazy';
+          thumb.append(img);
+          const meta = el('span', 'option-meta');
+          meta.append(el('span', 'option-code', opt.code), el('span', 'option-label', opt.label));
+          btn.append(thumb, meta);
+        } else {
+          const iconWrap = el('span', 'option-icon');
+          iconWrap.append(svgIcon(ICONS[opt.icon]));
+          const meta = el('span', 'option-meta');
+          meta.append(el('span', 'option-code', opt.code), el('span', 'option-label', opt.label));
+          btn.append(iconWrap, meta);
+        }
         btn.addEventListener('click', () => {
           selectedHamper[group.key] = idx;
           renderHamperBuilder();
@@ -565,7 +583,17 @@
         grid.append(btn);
       });
 
-      card.append(head, grid);
+      if (group.refImg) {
+        const ref = el('div', 'group-ref');
+        const refImg = el('img');
+        refImg.src = group.refImg;
+        refImg.alt = group.refAlt || '';
+        refImg.loading = 'lazy';
+        ref.append(refImg, el('span', 'note', group.refCaption));
+        card.append(head, grid, ref);
+      } else {
+        card.append(head, grid);
+      }
       container.append(card);
     });
 
@@ -1069,7 +1097,7 @@
 
     const showAdmin = document.body.dataset.page === 'admin' || location.hash === '#admin';
     const main = $('#main-content');
-    const footer = $('.site-footer');
+    const footer = $('.bh-footer');
     const admin = $('#admin');
     if (main) main.hidden = showAdmin;
     if (footer) footer.hidden = showAdmin;
